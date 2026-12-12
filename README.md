@@ -23,7 +23,7 @@
 class Me:
     name       = "Sabra Batool"
     studying   = "Robotics & AI (3rd Semester) 🎓"
-    hobby      = "Art 🎨"
+    hobby      = "Art 🎨, Bibliophile"
     currently  = "Learning Python, AI & Robotics, one project at a time"
     motto      = "If you can't explain it simply, you don't understand it well enough."
 
